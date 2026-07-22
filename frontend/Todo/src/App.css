@@ -1,0 +1,13 @@
+.login-container{
+    display: flex;
+    justify-content: center;
+    border: 1px solid red;
+    height: 100vh;
+
+}
+.login-div{
+    width: 40%;
+    min-height: fit-content;
+    border: 2px solid black;
+    overflow: hidden;
+}
